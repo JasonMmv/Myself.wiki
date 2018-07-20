@@ -1,4 +1,5 @@
-Jihoon Shin
+**# Jihoon Shin**
+
 CAREER HIGHLIGHTS, EXPERTISE, SKILLS AND STRENGTHS
 
 Hands-on developer with experience of Mobile Application : Extensive knowledge and experience from productizing mobile applications including AI (Artificial Intelligence) based applications as well as mobile payment and mobile commerce with operating them for 15 million consumers for years. As product head at Mediazen, led AI based hotel guest solution named ‘Ding4U’ and conducted hands-on development focusing on core handlers between application server and AI platform. Amazon Skill development : implemented AWS Lambda handler for voice-assisted dialog for service requests from customers using ‘ASK SDK v2 for Java’ Google Dialogflow App development : implemented Android app using ‘ai.api:sdk:2.0.7@aar’ Android App development : implemented JSON format request / response interaction based user-request handler. Spring Boot based server development : implemented JPA based db handler on AWS RDS, and JSON based API controller Inventor writing more than 30 patents : I have written about 30 patents as a primary inventor.
@@ -8,6 +9,7 @@ US work experience : As a mobile application specialist of SK Telecom, joined �
 Continuous learning software developer : Ionic App development : implemented a book searching app for acquiring this tech.
 
 PROFESSIONAL WORK EXPERIENCE
+
 [QTT 2018 ~ Present] CEO, Social Ecouragement Platform development (2018.1 ~ Present)
 
 [Mediazen 2016 ~ 2017] Technology Director, Hotel Guest Experience Management Solution development (2016.8 ~ 2017.12)
