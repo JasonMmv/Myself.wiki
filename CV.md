@@ -4,10 +4,10 @@ CAREER HIGHLIGHTS, EXPERTISE, SKILLS AND STRENGTHS
 
 * New Product developer : 10+ year new mobile application development.
 * Hands-on developer with experience of Mobile Application : Extensive knowledge and experience from productizing mobile applications including AI (Artificial Intelligence) based applications as well as mobile payment and mobile commerce with operating them for 15 million consumers for years. As product head at Mediazen, led AI based hotel guest solution named ‘Ding4U’ and conducted hands-on development focusing on core handlers between application server and AI platform. 
--Amazon Skill development : implemented AWS Lambda handler for voice-assisted dialog for service requests from customers using ‘ASK SDK v2 for Java’ 
--Google Dialogflow App development : implemented Android app using ‘ai.api:sdk:2.0.7@aar’ 
--Android App development : implemented JSON format request / response interaction based user-request handler. 
--Spring Boot based server development : implemented JPA based db handler on AWS RDS, and JSON based API controller 
+1. Amazon Skill development : implemented AWS Lambda handler for voice-assisted dialog for service requests from customers using ‘ASK SDK v2 for Java’ 
+1. Google Dialogflow App development : implemented Android app using ‘ai.api:sdk:2.0.7@aar’ 
+1. Android App development : implemented JSON format request / response interaction based user-request handler. 
+1. Spring Boot based server development : implemented JPA based db handler on AWS RDS, and JSON based API controller 
 
 * Inventor writing more than 30 patents : I have written about 30 patents as a primary inventor.
 
