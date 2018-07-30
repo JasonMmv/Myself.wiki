@@ -2,22 +2,26 @@
 
 CAREER HIGHLIGHTS, EXPERTISE, SKILLS AND STRENGTHS
 
-Hands-on developer with experience of Mobile Application : Extensive knowledge and experience from productizing mobile applications including AI (Artificial Intelligence) based applications as well as mobile payment and mobile commerce with operating them for 15 million consumers for years. As product head at Mediazen, led AI based hotel guest solution named ‘Ding4U’ and conducted hands-on development focusing on core handlers between application server and AI platform. 
-Amazon Skill development : implemented AWS Lambda handler for voice-assisted dialog for service requests from customers using ‘ASK SDK v2 for Java’ Google Dialogflow App development : implemented Android app using ‘ai.api:sdk:2.0.7@aar’ 
-Android App development : implemented JSON format request / response interaction based user-request handler. 
-Spring Boot based server development : implemented JPA based db handler on AWS RDS, and JSON based API controller Inventor writing more than 30 patents : I have written about 30 patents as a primary inventor.
+* New Product developer : 10+ year new mobile application development.
+* Hands-on developer with experience of Mobile Application : Extensive knowledge and experience from productizing mobile applications including AI (Artificial Intelligence) based applications as well as mobile payment and mobile commerce with operating them for 15 million consumers for years. As product head at Mediazen, led AI based hotel guest solution named ‘Ding4U’ and conducted hands-on development focusing on core handlers between application server and AI platform. 
+-Amazon Skill development : implemented AWS Lambda handler for voice-assisted dialog for service requests from customers using ‘ASK SDK v2 for Java’ 
+-Google Dialogflow App development : implemented Android app using ‘ai.api:sdk:2.0.7@aar’ 
+-Android App development : implemented JSON format request / response interaction based user-request handler. 
+-Spring Boot based server development : implemented JPA based db handler on AWS RDS, and JSON based API controller 
 
-US work experience : As a mobile application specialist of SK Telecom, joined ‘Mobile Money Ventures’, US based joint venture between Citigroup and SK Telecom, developed mobile banking, stock trading and mobile payment for Citi Bank in charge of product development.
+* Inventor writing more than 30 patents : I have written about 30 patents as a primary inventor.
 
-Continuous learning software developer : Ionic App development : implemented a book searching app for acquiring this tech.
+* US work experience : As a mobile application specialist of SK Telecom, joined ‘Mobile Money Ventures’, US based joint venture between Citigroup and SK Telecom, developed mobile banking, stock trading and mobile payment for Citi Bank in charge of product development.
+
+* Continuous learning software developer : Ionic App development : implemented a book searching app for acquiring this tech.
 
 PROFESSIONAL WORK EXPERIENCE
 
-[QTT 2018 ~ Present] CEO, Social Ecouragement Platform development (2018.1 ~ Present)
+[QTT 2018 ~ Present] CEO, Social Encouragement Platform development (2018.3 ~ Present)
 
-[Mediazen 2016 ~ 2017] Technology Director, Hotel Guest Experience Management Solution development (2016.8 ~ 2017.12)
+[Mediazen 2016 ~ 2018] Technology/Product Director, Hotel Guest Experience Management Solution development (2016.8 ~ 2018.2)
 
-Lead Hotel Concierge Product using AI platforms such as Amazon Alexa, Google Assistant and other proprietary solutions, which is called as ‘Ding4U’. (www.ding4u.com / https://www.facebook.com/LikeDing4U/ ) Developed a backend server system(WAS) based on Spring Boot and Google ‘Dialogflow’ which is Google’s Assistant Platform as a hands-on developer. (used Ubuntu on AWS, mysql on RDS, github / jira as tools) Developed Voice Assistant handler of Android staff app as a hands-on developer. Designed the overall architecture of the backend and key sequence diagrams such as staff’s workload balancer, analytic reports, and guest device management as well as AI based interaction with help of human voice, human voice based response to guests’ requests. Built ,as innovation head, key product concepts of Ding4U Gave a presentation to the public in ‘Hotel Show 2017’ as an industry expert. (Article : http://www.hotelrestaurant.co.kr/mobile/article.html?no=4099 , Video : http://npdjason.blogspot.ca/2017/11/hotel-show-2017-ding4u.html ) Wrote 4 patents which are about service request handler, voice assistant handler, idle time promotion activator, and system identifying multiple rooms in a single kiosk
+Lead Hotel Concierge Product using AI platforms such as Amazon Alexa, Google Assistant and other proprietary solutions, which is called as ‘Ding4U’. (www.ding4u.com / https://www.facebook.com/LikeDing4U/ ) Developed a backend server system(WAS) based on Spring Boot and Google ‘Dialogflow’ which is Google’s Assistant Platform as a hands-on developer. (used Ubuntu on AWS, mysql on RDS, github / jira as tools) Developed Voice Assistant handler of Android staff app as a hands-on developer. Designed the overall architecture of the backend and key sequence diagrams such as staff’s workload balancer, analytic reports, and guest device management as well as AI based interaction with help of human voice, human voice based response to guests’ requests. Built ,as innovation head, key product concepts of Ding4U Gave a presentation to the public in ‘Hotel Show 2017’ as an industry expert. (Article : [http://www.hotelrestaurant.co.kr/mobile/article.html?no=4099](http://www.hotelrestaurant.co.kr/mobile/article.html?no=4099) , Video : [http://npdjason.blogspot.ca/2017/11/hotel-show-2017-ding4u.html](http://npdjason.blogspot.ca/2017/11/hotel-show-2017-ding4u.html) ) Wrote 4 patents which are about service request handler, voice assistant handler, idle time promotion activator, and system identifying multiple rooms in a single kiosk
 
 [SK Planet 2012 ~ 2016] Team Leader / Product Director, Retail Store solution development (2012 ~ 2016.7)
 
