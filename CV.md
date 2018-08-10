@@ -17,9 +17,9 @@ CAREER HIGHLIGHTS, EXPERTISE, SKILLS AND STRENGTHS
 
 PROFESSIONAL WORK EXPERIENCE
 
-[QTT 2018 ~ Present] CEO, Social Encouragement Platform development (2018.2 ~ Present)
+Social Encouragement Platform development 
 
-[Mediazen 2016 ~ 2018] Technology/Product Director, Hotel Guest Experience Management Solution development (2016.8 ~ 2018.1)
+[Mediazen 2016 ~ Present] Technology/Product Director, Hotel Guest Experience Management Solution development (2016.8 ~ )
 
 Lead Hotel Concierge Product using AI platforms such as Amazon Alexa, Google Assistant and other proprietary solutions, which is called as ‘Ding4U’. (www.ding4u.com / https://www.facebook.com/LikeDing4U/ ) Developed a backend server system(WAS) based on Spring Boot and Google ‘Dialogflow’ which is Google’s Assistant Platform as a hands-on developer. (used Ubuntu on AWS, mysql on RDS, github / jira as tools) Developed Voice Assistant handler of Android staff app as a hands-on developer. Designed the overall architecture of the backend and key sequence diagrams such as staff’s workload balancer, analytic reports, and guest device management as well as AI based interaction with help of human voice, human voice based response to guests’ requests. Built ,as innovation head, key product concepts of Ding4U Gave a presentation to the public in ‘Hotel Show 2017’ as an industry expert. (Article : [http://www.hotelrestaurant.co.kr/mobile/article.html?no=4099](http://www.hotelrestaurant.co.kr/mobile/article.html?no=4099) , Video : [http://npdjason.blogspot.ca/2017/11/hotel-show-2017-ding4u.html](http://npdjason.blogspot.ca/2017/11/hotel-show-2017-ding4u.html) ) Wrote 4 patents which are about service request handler, voice assistant handler, idle time promotion activator, and system identifying multiple rooms in a single kiosk
 
