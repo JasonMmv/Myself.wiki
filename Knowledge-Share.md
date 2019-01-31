@@ -1,1 +1,1 @@
-<iframe width="576" height="360" src="https://www.youtube.com/embed/5FWSfu-B2-g?list=PLnB2do3cbKem-UQmz0EDLg19QPjWUgKIs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Building a scheduler with REST API server](https://youtu.be/5FWSfu-B2-g?list=PLnB2do3cbKem-UQmz0EDLg19QPjWUgKIs)
