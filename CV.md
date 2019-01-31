@@ -8,10 +8,11 @@ CAREER HIGHLIGHTS, EXPERTISE, SKILLS AND STRENGTHS
 1. Google Dialogflow App development : implemented Android app using ‘ai.api:sdk:2.0.7@aar’ 
 1. Android App development : implemented JSON format request / response interaction based user-request handler. 
 1. Spring Boot based server development : implemented JPA based db handler on AWS RDS, and JSON based API controller 
+1. NODE.JS based server development : implemented scheduler for posting automatically for QTT service on top of GCP.
+1. IONIC App development : implemented 2 apps with IONIC 3
 
 * Inventor writing more than 30 patents : I have written about 30 patents as a primary inventor.
 
 * US work experience : As a mobile application specialist of SK Telecom, joined ‘Mobile Money Ventures’, US based joint venture between Citigroup and SK Telecom, developed mobile banking, stock trading and mobile payment for Citi Bank in charge of product development.
 
-* Continuous learning software developer : Ionic App development : implemented a book searching app for acquiring this tech.
 
